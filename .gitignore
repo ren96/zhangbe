@@ -1,0 +1,54 @@
+# ============================================================
+# 个人账本管理系统 · Git 忽略规则
+# 原则：源码与配置模板进仓库，运行时数据、密钥、构建产物不进仓库
+# ============================================================
+
+# ---------- 运行时数据（含账本数据库、加密密钥、用户照片，切勿提交）----------
+账本管理系统数据/
+旧版Excel数据/
+backup/
+*.log
+*.log.*
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# ---------- PyInstaller / Inno Setup 产物 ----------
+Output/
+*.manifest
+*.spec.bak
+*.exe
+*.msi
+
+# ---------- IDE / 编辑器 ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+
+# ---------- 临时文件 ----------
+*.tmp
+*.bak
+*.orig
+~$*
+*.lnk
+Thumbs.db
+desktop.ini
+
+# ---------- 本地测试与个人环境 ----------
+test_data/
+tmp/
+.env
+.env.*

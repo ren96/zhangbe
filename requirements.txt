@@ -1,0 +1,24 @@
+# 个人账本管理系统 · 运行依赖
+# 安装：pip install -r requirements.txt
+# 打包另需 PyInstaller（见 README「打包发布」一节）
+
+# 数据处理
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1          # 智能导出 Excel（含图表、样式）
+python-dateutil>=2.8   # 按月/年推算日期区间
+
+# 图表可视化
+matplotlib>=3.7
+
+# 图片与界面资源
+Pillow>=10.0
+
+# 加密与存储
+pycryptodome>=3.19     # AES 加密账本数据
+
+# 报表导出
+reportlab>=4.0         # 导出 PDF 报表（内嵌中文字体处理）
+
+# 中文用户名转拼音（SQLite 英文表名生成）
+pypinyin>=0.51
